@@ -1,47 +1,23 @@
-# 👋 Hi, I'm Randy (Bimmr)
+# Hi, I'm Randy
 
-Welcome to my GitHub profile! I'm a developer based in Ontario, Canada, with a passion for creating tools that enhance user experiences across various platforms.
+I'm a developer in Ontario, Canada. Most of what I build is browser extensions, small automation tools, and Minecraft plugins. I also make websites for individuals and companies.
 
----
+I mainly work in JavaScript and Java, with a bit of MySQL, HTML, and CSS.
 
-## 🛠️ What I Do
+## Some things I've made
 
-- **Chromium Extensions**: Developing browser extensions to improve web navigation and functionality.
-- **Automation Tools**: Building scripts and tools to automate tasks and improve efficiency.
-- **Minecraft Plugins**: Creating plugins, mods, and libraries for SpigotMC
-- **Web Development**: Create an online web presence for individuals and companies
+- [**Site-Viewer**](https://github.com/Bimmr/Site-Viewer): crawls a website and shows its pages, links, assets, files, and media all in one place.
+- [**Newsletter-Generator**](https://github.com/Bimmr/Newsletter-Generator): an automation tool that lets Manulife Wealth's SiteForward advisors put together client newsletters.
+- [**Warframe-Loadout-Randomizer**](https://github.com/Bimmr/Warframe-Loadout-Randomizer): rolls a random loadout when you want to play something different.
+- [**BimmCore**](https://github.com/Bimmr/BimmCore): a core library for SpigotMC plugins with the utilities I kept rewriting.
 
----
+### Monster Hunter mods
 
-## 🔧 Technologies & Tools
+- [**Monster-Hunter-Rise-Reframework-Scripts**](https://github.com/Bimmr/Monster-Hunter-Rise-Reframework-Scripts-): REFramework scripts for Monster Hunter Rise.
+- [**MHWS-Buffer**](https://github.com/Bimmr/MHWS-Buffer)
+- [**MHWS-Auto-Element**](https://github.com/Bimmr/MHWS-Auto-Element)
+- [**MHWS-Weapon-Swapper**](https://github.com/Bimmr/MHWS-Weapon-Swapper)
 
-- **Languages**: JavaScript, Java, MySQL, HTML, CSS
-- **Tools**: Git, GitHub, Node.js
+## Contact
 
----
-
-## 📌 Featured Projects
-
-### [Site-Viewer](https://github.com/Bimmr/Site-Viewer)
-Crawl and/or view a website's pages, links, assets, files, and media all in one location. 
-
-### [Manulife Wealth's SiteForward Newsletter Generator](https://newsletter.siteforward.ca/)
-An automation tool for Manulife Wealth's SiteForward advisors to create newsletters to send out to their clients
-
-### [Warframe-Randomizer](https://github.com/Bimmr/Warframe-Randomizer)
-A randomizer tool for *Warframe* that generates unique loadouts for a fresh gameplay experience.
-
-### [Monster-Hunter-Rise-Reframework-Scripts](https://github.com/Bimmr/Monster-Hunter-Rise-Reframework-Scripts-)
-Scripts for modding *Monster Hunter Rise* using the REFramework.
-
-### [BimmCore](https://github.com/Bimmr/BimmCore)
-A core plugin for *SpigotMC*, providing utilities for Minecraft plugin development.
-
----
-
-## 📬 Get in Touch
-
-- **Website**: [https://Bimmr.com](https://Bimmr.com)
-- **Email**: [Contact via GitHub](https://github.com/Bimmr)
-
-Feel free to explore my repositories and reach out if you have any questions or collaboration ideas!
+[Bimmr.com](https://Bimmr.com), or open an issue on any of my repos.
